@@ -1,14 +1,14 @@
-import React, { useContext } from "react";
+import React, { useContext, useState } from "react";
 import "./FoodItem.css";
 import { assets } from "../../assets/assets";
 import { Storecontext } from "../../contexts/ContextStore";
-function FoodItem({ id, name, price, description, image }) {
+function FoodItem ({ id, name, price, description, image }) {
   const { CartItem, addTocart, RemoveCartItem } = useContext(Storecontext);
   return (
     <div className="food-item">
       <div className="food-item-image-container">
         <img className="food-item-img" src={image} alt="" />
-        {!CartItem[id] ? (
+        { !CartItem[id] ? (
           <img
             className="add"
             onClick={() => addTocart(id)}

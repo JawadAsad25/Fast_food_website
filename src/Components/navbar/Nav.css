@@ -51,3 +51,36 @@ position: relative;
  top: -8px;
  right: -8px;
 }
+
+                                    
+
+
+
+@media(max-width:900px){
+    .navbar .logo{
+        width: 140px;
+
+    }
+    .navbar-menu{
+        gap: 15px;
+        font-size: 17px;
+    }
+    .navbar-Right{
+        gap: 30px;
+    }
+    .navbar-Right img{
+        width: 20px;
+        padding: 7px 20px;
+        font-size: 15px;
+    }
+    
+}
+@media(max-width:750px){
+   
+    .navbar-menu{
+   display: none;
+    }
+
+ 
+    
+}
